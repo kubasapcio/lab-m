@@ -1,10 +1,19 @@
 import { Component, OnInit } from '@angular/core';
+import { DatePipe } from '@angular/common';
+import { MatButtonModule } from '@angular/material/button';
+import { MatCardModule } from '@angular/material/card';
+import { MatIconModule } from '@angular/material/icon';
 import { Task } from '../task';
 import { Tasks as TasksService } from '../tasks';
 
 @Component({
   selector: 'app-archive',
-  imports: [],
+  imports: [
+    DatePipe,
+    MatButtonModule,
+    MatCardModule,
+    MatIconModule,
+  ],
   templateUrl: './archive.html',
   styleUrl: './archive.css',
 })

@@ -37,6 +37,13 @@
       "completed": true,
       "archived": true,
       "id": "TJuKTLcliT4"
+    },
+    {
+      "title": "zadanie",
+      "deadline": "2026-12-01",
+      "completed": true,
+      "archived": false,
+      "id": "LPVBrC0ioQg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

@@ -1,55 +1,15 @@
-header {
-  background-color: #2c387e;
-  color: #ffffff;
-  padding: 16px 32px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-  font-family: Arial, Helvetica, sans-serif;
+mat-toolbar {
+  margin-bottom: 20px;
 }
 
-header h1 {
+mat-toolbar h1 {
   margin: 0;
-  font-size: 1.5rem;
-  font-weight: 600;
-}
-
-header nav {
-  display: flex;
-  gap: 8px;
-}
-
-header nav a {
-  color: rgba(255, 255, 255, 0.85);
-  text-decoration: none;
-  padding: 8px 16px;
-  border-radius: 6px;
-  font-size: 0.95rem;
+  font-size: 1.25rem;
   font-weight: 500;
-  transition: background-color 0.2s, color 0.2s;
-}
-
-header nav a:hover {
-  background-color: rgba(255, 255, 255, 0.15);
-  color: #ffffff;
-}
-
-header nav a.active {
-  background-color: #ffffff;
-  color: #2c387e;
-  font-weight: 600;
-}
-
-.router-outlet {
-  padding: 24px 16px;
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 footer {
-  border: 2px solid green;
-  padding: 12px 32px;
-  text-align: left;
-  font-family: Arial, Helvetica, sans-serif;
-  margin-top: 24px;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
 }
